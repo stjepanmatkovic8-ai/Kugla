@@ -1,0 +1,18 @@
+{
+  "name": "Shot Put Career — Muško bacanje kugle",
+  "short_name": "Shot Put",
+  "description": "Karijerna igra muškog bacanja kugle s kvalifikacijama, finalom, rekordima i vječnim tablicama.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
